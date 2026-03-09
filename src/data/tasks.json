@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Изучить React",
+    "description": "Прочитать документацию по React",
+    "status": "Активная задача",
+    "priority": "Высокий",
+    "createdDate": "2026-01-15"
+  },
+  {
+    "id": 2,
+    "title": "Сверстать макет",
+    "description": "Сверстать страницу по Figma",
+    "status": "Задача выполнена",
+    "priority": "Средний",
+    "createdDate": "2026-01-14"
+  },
+  {
+    "id": 3,
+    "title": "Настроить Vite",
+    "description": "Настроить сборщик Vite",
+    "status": "Задача отменена",
+    "priority": "Низкий",
+    "createdDate": "2026-01-13"
+  }
+]
